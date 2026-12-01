@@ -1,5 +1,5 @@
 # Ex02 Django ORM Web Application
-## Date: 14-10-26
+## Date: 01-12-26
 ## Ref no: 26004326
 
 ## AIM
@@ -25,7 +25,7 @@ Enter the code for admin.py and models.py
 Execute Django admin and create details for 10 books
 
 ## PROGRAM
-'''
+~~~
 admin.py
 
 from django.contrib import admin
@@ -44,7 +44,7 @@ class swiggy(models.Model):
 
 class swiggyAdmin(admin.ModelAdmin):
     list_display=('fno','fname','price','rating')
-'''
+~~~
 
 ## OUTPUT
 
